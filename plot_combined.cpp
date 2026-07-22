@@ -159,7 +159,7 @@ TreeS,
 TreeB,
 "m_rec",
 "Recoil mass [GeV]",
-60,
+25,
 0,
 200
 );
@@ -173,7 +173,7 @@ TreeS,
 TreeB,
 "sum_E",
 "Total Energy [GeV]",
-60,
+25,
 0,
 450
 );
@@ -187,7 +187,7 @@ TreeS,
 TreeB,
 "sum_PT",
 "Total pT [GeV]",
-60,
+25,
 0,
 250
 );
@@ -201,7 +201,7 @@ TreeS,
 TreeB,
 "cos_theta",
 "cos(theta)",
-60,
+25,
 -1,
 1
 );
